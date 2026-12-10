@@ -1,0 +1,3 @@
+[submodule "third_party/GaussCraft"]
+	path = third_party/GaussCraft
+	url = https://github.com/jiwonhaha/GaussCraft.git
